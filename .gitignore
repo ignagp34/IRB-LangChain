@@ -8,3 +8,19 @@ log/
 
 # Local Claude Code settings
 .claude/
+
+# Local validator output (curated evidence goes to docs/validation/)
+evidence/
+
+# Python tooling
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/

@@ -3,7 +3,7 @@
 # Pulls personal/humble, installs deps, rebuilds the cognitive stack, runs tests.
 #
 # Usage (inside WSL):
-#   cd /mnt/c/Users/Ignacio\ González/OneDrive/Escritorio/IRB
+#   cd /path/to/IRB-LangChain  # replace with your local clone path
 #   chmod +x wsl_setup.sh
 #   ./wsl_setup.sh                       # full setup (pull + apt + pip + build + test)
 #   ./wsl_setup.sh --no-apt              # skip system package install (already done)
